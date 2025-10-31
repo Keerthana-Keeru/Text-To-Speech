@@ -1,0 +1,9 @@
+gradio
+transformers
+torch
+numpy
+soundfile
+safetensors
+accelerate
+invisible_watermark
+diffusers
